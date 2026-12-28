@@ -1,0 +1,5 @@
+zip 38 MB, no key
+Traceback (most recent call last):
+  File "C:\Users\admins\Desktop\GoW_ThaiDub\universal\prepare_release.py", line 22, in <module>
+    "gh repo view GoW-ThaiDub >nul 2>&1 || gh repo create GoW-ThaiDub --private --source . --remote origin || goto fail\r\n"
+TypeError: must be real number, not WindowsPath

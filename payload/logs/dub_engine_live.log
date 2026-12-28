@@ -1,0 +1,739 @@
+18:15:16 auto voice profiles: 20
+18:15:16 lines: approved=147 ready=646 to_translate=21466
+18:15:16 v2 ready, 646 lines
+18:15:18 auto voice profiles refined by Gemini
+18:16:14 fallback voice 102374 en-US-AvaMultilingualNeural
+18:16:14 drop late 102374 (4.0s)
+18:16:17 fallback voice 102376 en-US-AvaMultilingualNeural
+18:16:17 play 102376 Freya wait=3.40s subtitle=4.17 audio=3.84s
+18:16:17 fallback voice 102375 en-US-AvaMultilingualNeural
+18:16:18 drop late 102375 (6.6s)
+18:16:19 play 102377 Atreus wait=0.80s subtitle=3.36 audio=2.69s
+18:16:22 play 102378 Atreus wait=0.12s subtitle=1.22 audio=1.20s
+18:16:24 fallback voice 102379 en-US-AvaMultilingualNeural
+18:16:26 play 102379 Freya wait=2.50s subtitle=2.34 audio=2.33s
+18:16:33 fallback voice 102380 en-US-AvaMultilingualNeural
+18:16:34 drop late 102380 (7.7s)
+18:16:38 fallback voice 102381 en-US-AvaMultilingualNeural
+18:16:38 fallback voice 102382 en-US-AvaMultilingualNeural
+18:16:39 drop late 102382 (6.2s)
+18:16:39 drop late 102381 (8.9s)
+18:16:41 fallback voice 102383 en-US-AvaMultilingualNeural
+18:16:42 drop late 102383 (8.0s)
+18:16:48 fallback voice 102384 en-US-AvaMultilingualNeural
+18:16:51 fallback voice 102391 en-US-AvaMultilingualNeural
+18:16:52 drop late 102391 (5.6s)
+18:16:54 fallback voice 102385 en-US-AvaMultilingualNeural
+18:16:56 play 102394 Atreus wait=0.95s subtitle=0.48 audio=0.41s
+18:16:58 play 102395 Atreus wait=1.60s subtitle=1.34 audio=1.20s
+18:16:59 fallback voice 102392 en-US-AvaMultilingualNeural
+18:17:03 play 102398 Atreus wait=1.29s subtitle=0.60 audio=0.58s
+18:17:04 fallback voice 102396 en-US-AvaMultilingualNeural
+18:17:04 fallback voice 102397 en-US-AvaMultilingualNeural
+18:17:05 drop late 102396 (6.7s)
+18:17:05 play 102399 Atreus wait=1.59s subtitle=1.33 audio=1.32s
+18:17:05 fallback voice 102450 en-US-AvaMultilingualNeural
+18:17:06 drop late 102450 (4.7s)
+18:17:12 fallback voice 102401 en-US-AvaMultilingualNeural
+18:17:12 fallback voice 102400 en-US-AvaMultilingualNeural
+18:17:13 drop late 102401 (5.8s)
+18:17:13 drop late 102400 (8.1s)
+18:17:22 fallback voice 102402 en-US-AvaMultilingualNeural
+18:17:23 play 102402 Freya wait=3.72s subtitle=1.86 audio=1.91s
+18:17:28 fallback voice 102403 en-US-AvaMultilingualNeural
+18:17:28 play 102403 Freya wait=1.42s subtitle=2.30 audio=1.87s
+18:17:33 fallback voice 102404 en-US-AvaMultilingualNeural
+18:17:34 play 102404 Freya wait=0.23s subtitle=3.05 audio=2.80s
+18:17:40 play 102405 Atreus wait=0.21s subtitle=0.52 audio=0.32s
+18:17:42 play 102406 Atreus wait=0.56s subtitle=1.67 audio=1.43s
+18:17:44 play 102407 Atreus wait=0.16s subtitle=1.69 audio=1.72s
+18:17:46 play 102408 Atreus wait=0.29s subtitle=0.50 audio=0.43s
+18:17:48 play 102409 Atreus wait=0.38s subtitle=1.15 audio=0.96s
+18:17:52 fallback voice 102410 en-US-AvaMultilingualNeural
+18:17:52 play 102410 Freya wait=2.91s subtitle=3.64 audio=2.72s
+18:17:56 play 102412 Kratos wait=0.78s subtitle=0.53 audio=0.38s
+18:17:58 play 102413 Atreus wait=1.28s subtitle=1.38 audio=1.42s
+18:17:59 fallback voice 102411 en-US-AvaMultilingualNeural
+18:17:59 drop late 102411 (5.2s)
+18:18:02 play 102419 Atreus wait=2.21s subtitle=0.87 audio=0.85s
+18:18:04 play 102420 Atreus wait=2.54s subtitle=1.70 audio=1.77s
+18:18:04 fallback voice 102414 en-US-AvaMultilingualNeural
+18:18:06 play 102421 Atreus wait=1.95s subtitle=? audio=0.92s
+18:18:11 play 102423 Atreus wait=1.25s subtitle=0.63 audio=0.61s
+18:18:13 play 102424 Atreus wait=2.05s subtitle=1.47 audio=1.46s
+18:18:13 fallback voice 102422 en-US-AvaMultilingualNeural
+18:18:14 drop late 102422 (8.5s)
+18:18:21 fallback voice 102425 en-US-AvaMultilingualNeural
+18:18:2118:18:21 fallback voice 102426 en-US-AvaMultilingualNeural
+ drop late 102425 (8.5s)
+18:18:21 drop late 102426 (6.5s)
+18:18:26 fallback voice 102427 en-US-AvaMultilingualNeural
+18:18:26 drop late 102427 (8.9s)
+18:18:31 fallback voice 102428 en-US-AvaMultilingualNeural
+18:18:31 drop late 102428 (9.6s)
+18:18:31 fallback voice 102429 en-US-AvaMultilingualNeural
+18:18:32 drop late 102429 (5.7s)
+18:18:37 fallback voice 102430 en-US-AvaMultilingualNeural
+18:18:39 play 102437 Atreus wait=1.22s subtitle=1.05 audio=0.82s
+18:18:40 fallback voice 102433 en-US-AvaMultilingualNeural
+18:18:40 drop late 102433 (7.0s)
+18:18:41 play 102438 Atreus wait=1.42s subtitle=1.16 audio=1.22s
+18:18:42 fallback voice 102434 en-US-AvaMultilingualNeural
+18:18:43 play 102439 Kratos wait=1.45s subtitle=1.74 audio=1.03s
+18:18:46 translate error HTTPError 429
+18:18:47 play 102441 Atreus wait=0.93s subtitle=0.50 audio=0.47s
+18:18:47 fallback voice 102440 en-US-AvaMultilingualNeural
+18:18:48 play 102440 Freya wait=3.45s subtitle=1.11 audio=1.09s
+18:18:48 translate error HTTPError 429
+18:18:49 play 102442 Atreus wait=1.40s subtitle=2.46 audio=2.40s
+18:18:54 fallback voice 102443 en-US-AvaMultilingualNeural
+18:18:55 drop late 102443 (4.3s)
+18:19:01 fallback voice 102444 en-US-AvaMultilingualNeural
+18:19:04 drop late 102444 (11.0s)
+18:19:05 fallback voice 102449 en-US-AvaMultilingualNeural
+18:19:23 fallback voice 102450 en-US-AvaMultilingualNeural
+18:19:23 play 102450 Freya wait=3.58s subtitle=0.77 audio=0.56s
+18:19:24 play 102453 Atreus wait=2.41s subtitle=1.39 audio=1.36s
+18:19:24 fallback voice 102451 en-US-AvaMultilingualNeural
+18:19:29 fallback voice 102454 en-US-AvaMultilingualNeural
+18:19:29 drop late 102454 (5.2s)
+18:19:29 fallback voice 102455 en-US-AvaMultilingualNeural
+18:19:30 drop late 102455 (4.4s)
+18:19:34 fallback voice 102456 en-US-AvaMultilingualNeural
+18:19:35 play 102456 Freya wait=0.20s subtitle=0.81 audio=0.81s
+18:19:40 fallback voice 102457 en-US-AvaMultilingualNeural
+18:19:42 play 102457 Freya wait=0.23s subtitle=4.57 audio=4.42s
+18:19:47 fallback voice 102459 en-US-AvaMultilingualNeural
+18:19:54 fallback voice 102461 en-US-AvaMultilingualNeural
+18:19:56 play 102458 Atreus wait=0.33s subtitle=1.55 audio=1.46s
+18:19:58 play 102459 Freya wait=0.17s subtitle=3.75 audio=3.51s
+18:20:02 play 102460 Kratos wait=0.15s subtitle=0.57 audio=0.49s
+18:20:04 play 102461 Freya wait=0.45s subtitle=1.52 audio=1.51s
+18:20:05 fallback voice 102464 en-US-AvaMultilingualNeural
+18:20:06 play 102462 Atreus wait=0.13s subtitle=0.70 audio=0.49s
+18:20:07 play 102463 Atreus wait=0.24s subtitle=0.91 audio=0.63s
+18:20:09 play 102464 Freya wait=0.48s subtitle=1.45 audio=1.44s
+18:20:12 fallback voice 102465 en-US-AvaMultilingualNeural
+18:20:12 play 102465 Freya wait=2.21s subtitle=2.66 audio=2.47s
+18:20:18 fallback voice 102466 en-US-AvaMultilingualNeural
+18:20:20 drop late 102466 (6.7s)
+18:20:25 fallback voice 102468 en-US-AvaMultilingualNeural
+18:20:33 fallback voice 102469 en-US-AvaMultilingualNeural
+18:20:35 play 102467 Atreus wait=0.44s subtitle=1.60 audio=1.59s
+18:20:37 play 102468 Freya wait=0.06s subtitle=0.71 audio=0.72s
+18:20:38 fallback voice 102470 en-US-AvaMultilingualNeural
+18:20:39 play 102469 Freya wait=1.39s subtitle=4.93 audio=4.92s
+18:20:44 fallback voice 102472 en-US-AvaMultilingualNeural
+18:20:50 fallback voice 102473 en-US-AvaMultilingualNeural
+18:20:51 18:20:51translate error AttributeError  
+play 102301 Kratos wait=1.52s subtitle=1.00 audio=0.96s
+18:20:59 fallback voice 102304 en-US-AvaMultilingualNeural
+18:20:59 fallback voice 102474 en-US-AvaMultilingualNeural
+18:21:00 drop late 102304 (9.0s)
+18:21:04 fallback voice 102305 en-US-AvaMultilingualNeural
+18:21:05 drop late 102305 (8.3s)
+18:21:06 fallback voice 102306 en-US-AvaMultilingualNeural
+18:21:06 drop late 102306 (5.8s)
+18:21:09 play 102302 Kratos wait=0.77s subtitle=0.65 audio=0.49s
+18:21:12 fallback voice 102307 en-US-AvaMultilingualNeural
+18:21:12 play 102307 Freya wait=2.87s subtitle=0.89 audio=0.89s
+18:21:18 fallback voice 102309 en-US-AvaMultilingualNeural
+18:21:18 play 102309 Freya wait=3.33s subtitle=1.39 audio=0.86s
+18:21:19 fallback voice 102308 en-US-AvaMultilingualNeural
+18:21:20 drop late 102308 (9.2s)
+18:21:22 fallback voice 102310 en-US-AvaMultilingualNeural
+18:21:22 drop late 102310 (5.5s)
+18:21:24 fallback voice 102311 en-US-AvaMultilingualNeural
+18:21:24 drop late 102311 (6.0s)
+18:21:30 fallback voice 102312 en-US-AvaMultilingualNeural
+18:21:30 drop late 102312 (6.7s)
+18:21:33 fallback voice 102313 en-US-AvaMultilingualNeural
+18:21:34 drop late 102313 (6.7s)
+18:21:39 fallback voice 102315 en-US-AvaMultilingualNeural
+18:21:39 play 102315 Freya wait=1.57s subtitle=5.74 audio=3.97s
+18:21:39 fallback voice 102314 en-US-AvaMultilingualNeural
+18:21:39 drop late 102314 (7.6s)
+18:21:46 fallback voice 102316 en-US-AvaMultilingualNeural
+18:21:46 play 102316 Freya wait=2.62s subtitle=3.51 audio=2.89s
+18:21:51 fallback voice 102317 en-US-AvaMultilingualNeural
+18:21:51 drop late 102317 (4.4s)
+18:21:56 fallback voice 102318 en-US-AvaMultilingualNeural
+18:21:56 drop late 102318 (5.4s)
+18:21:57 play 102329 Atreus wait=2.64s subtitle=? audio=1.20s
+18:21:58 fallback voice 102319 en-US-AvaMultilingualNeural
+18:21:58 play 102319 Freya wait=2.37s subtitle=6.66 audio=4.37s
+18:22:07 drop late 102320 (4.6s)
+18:22:14 fallback voice 102321 en-US-AvaMultilingualNeural
+18:22:14 drop late 102321 (4.7s)
+18:22:19 fallback voice 102322 en-US-AvaMultilingualNeural
+18:22:19 play 102322 Freya wait=2.86s subtitle=4.91 audio=3.04s
+18:22:25 fallback voice 102323 en-US-AvaMultilingualNeural
+18:22:25 drop late 102323 (4.2s)
+18:22:32 fallback voice 102324 en-US-AvaMultilingualNeural
+18:22:32 drop late 102324 (6.9s)
+18:22:38 fallback voice 102325 en-US-AvaMultilingualNeural
+18:22:38 drop late 102325 (7.5s)
+18:22:39 fallback voice 102326 en-US-AvaMultilingualNeural
+18:22:39 drop late 102326 (4.1s)
+18:22:45 play 102303 Kratos wait=0.65s subtitle=0.98 audio=0.34s
+18:22:45 fallback voice 102328 en-US-AvaMultilingualNeural
+18:22:46 play 102328 Freya wait=0.03s subtitle=1.05 audio=0.79s
+18:22:50 fallback voice 102330 en-US-AvaMultilingualNeural
+18:22:51 fallback voice 102327 en-US-AvaMultilingualNeural
+18:22:51 drop late 102327 (13.0s)
+18:22:54 fallback voice 102476 en-US-AvaMultilingualNeural
+18:22:55 drop late 102476 (8.0s)
+18:22:55 fallback voice 102477 en-US-AvaMultilingualNeural
+18:22:56 drop late 102477 (4.0s)
+18:23:02 fallback voice 102478 en-US-AvaMultilingualNeural
+18:23:03 play 102482 Atreus wait=0.88s subtitle=0.50 audio=0.47s
+18:23:06 play 102483 Atreus wait=2.96s subtitle=1.66 audio=1.65s
+18:23:10 fallback voice 102479 en-US-AvaMultilingualNeural
+18:23:12 play 102485 Atreus wait=0.44s subtitle=1.89 audio=1.88s
+18:23:12 fallback voice 102484 en-US-AvaMultilingualNeural
+18:23:13 drop late 102484 (7.6s)
+18:23:17 fallback voice 102486 en-US-AvaMultilingualNeural
+18:23:19 fallback voice 102487 en-US-AvaMultilingualNeural
+18:23:19 drop late 102487 (5.6s)
+18:23:25 fallback voice 102488 en-US-AvaMultilingualNeural
+18:23:25 drop late 102488 (7.6s)
+18:23:33 fallback voice 102489 en-US-AvaMultilingualNeural
+18:23:33 drop late 102489 (7.9s)
+18:23:36 fallback voice 102490 en-US-AvaMultilingualNeural
+18:23:36 drop late 102490 (6.9s)
+18:23:37 fallback voice 102491 en-US-AvaMultilingualNeural
+18:23:37 drop late 102491 (5.2s)
+18:23:38 fallback voice 102492 en-US-AvaMultilingualNeural
+18:23:44 fallback voice 102493 en-US-AvaMultilingualNeural
+18:23:52 play 102492 Freya wait=0.14s subtitle=3.96 audio=3.37s
+18:23:52 fallback voice 102496 en-US-AvaMultilingualNeural
+18:23:57 play 102493 Freya wait=0.21s subtitle=4.92 audio=3.97s
+18:23:58 fallback voice 102497 en-US-AvaMultilingualNeural
+18:24:03 fallback voice 102498 en-US-AvaMultilingualNeural
+18:24:10 play 102496 Freya wait=0.39s subtitle=1.25 audio=1.68s
+18:24:11 play 102497 Freya wait=0.18s subtitle=4.91 audio=4.30s
+18:24:16 fallback voice 102499 en-US-AvaMultilingualNeural
+18:24:16 play 102498 Freya wait=0.08s subtitle=1.99 audio=1.68s
+18:24:19 play 102499 Freya wait=0.71s subtitle=3.29 audio=3.27s
+18:24:23 play 102500 Atreus wait=0.44s subtitle=2.17 audio=2.15s
+18:24:24 fallback voice 102501 en-US-AvaMultilingualNeural
+18:24:25 play 102501 Freya wait=0.17s subtitle=4.34 audio=3.80s
+18:24:30 fallback voice 102502 en-US-AvaMultilingualNeural
+18:24:31 play 102502 Freya wait=0.73s subtitle=2.00 audio=1.98s
+18:24:35 fallback voice 102503 en-US-AvaMultilingualNeural
+18:24:36 play 102503 Freya wait=3.66s subtitle=2.76 audio=2.75s
+18:24:41 fallback voice 102505 en-US-AvaMultilingualNeural
+18:24:46 play 102504 Atreus wait=0.30s subtitle=1.77 audio=1.26s
+18:24:47 fallback voice 102507 en-US-AvaMultilingualNeural
+18:24:48 play 102505 Freya wait=0.16s subtitle=0.62 audio=0.61s
+18:24:50 play 102506 Kratos wait=0.39s subtitle=1.19 audio=1.08s
+18:24:52 play 102507 Freya wait=0.77s subtitle=1.53 audio=2.37s
+18:24:54 fallback voice 102508 en-US-AvaMultilingualNeural
+18:24:55 play 102508 Freya wait=1.56s subtitle=2.81 audio=2.81s
+18:24:56 play 102509 Kratos wait=0.29s subtitle=1.00 audio=0.97s
+18:25:01 fallback voice 102510 en-US-AvaMultilingualNeural
+18:25:01 play 102510 Freya wait=2.95s subtitle=3.39 audio=2.67s
+18:25:03 play 102512 Atreus wait=1.57s subtitle=2.07 audio=2.06s
+18:25:04 translate error AttributeError 
+18:25:07 fallback voice 102511 en-US-AvaMultilingualNeural
+18:25:10 fallback voice 102513 en-US-AvaMultilingualNeural
+18:25:11 drop late 102513 (6.6s)
+18:25:13 fallback voice 102514 en-US-AvaMultilingualNeural
+18:25:21 fallback voice 102517 en-US-AvaMultilingualNeural
+18:25:27 fallback voice 102518 en-US-AvaMultilingualNeural
+18:25:43 fallback voice 101683 en-US-AvaMultilingualNeural
+18:25:43 drop late 101683 (4.4s)
+18:25:45 fallback voice 101684 en-US-AvaMultilingualNeural
+18:25:46 play 101684 Freya wait=3.12s subtitle=0.91 audio=1.41s
+18:25:50 fallback voice 101685 en-US-AvaMultilingualNeural
+18:25:50 drop late 101685 (5.0s)
+18:25:52 fallback voice 101687 en-US-AvaMultilingualNeural
+18:25:52 drop late 101687 (4.1s)
+18:25:54 fallback voice 101686 en-US-AvaMultilingualNeural
+18:25:54 drop late 101686 (7.4s)
+18:25:54 fallback voice 101688 en-US-AvaMultilingualNeural
+18:25:55 drop late 101688 (5.1s)
+18:25:59 fallback voice 101689 en-US-AvaMultilingualNeural
+18:25:59 drop late 101689 (7.1s)
+18:26:00 fallback voice 101690 en-US-AvaMultilingualNeural
+18:26:00 drop late 101690 (6.0s)
+18:26:01 play 101693 Atreus wait=1.10s subtitle=0.49 audio=0.53s
+18:26:02 fallback voice 101691 en-US-AvaMultilingualNeural
+18:26:02 drop late 101691 (5.7s)
+18:26:06 fallback voice 101692 en-US-AvaMultilingualNeural
+18:26:06 play 101692 Freya wait=2.98s subtitle=5.24 audio=4.81s
+18:26:12 play 101694 Atreus wait=0.14s subtitle=0.83 audio=0.34s
+18:26:16 play 101696 Kratos wait=0.11s subtitle=0.67 audio=0.34s
+18:26:18 play 101695 Atreus wait=0.33s subtitle=1.89 audio=1.22s
+18:26:21 play 101697 Kratos wait=0.22s subtitle=1.17 audio=0.78s
+18:26:22 play 101698 Kratos wait=0.16s subtitle=0.79 audio=0.49s
+18:26:28 play 101806 Atreus wait=1.39s subtitle=0.90 audio=0.87s
+18:26:29 play 101807 Kratos wait=0.58s subtitle=1.03 audio=0.72s
+18:26:31 play 101808 Kratos wait=0.60s subtitle=0.77 audio=0.80s
+18:26:34 play 101812 Atreus wait=1.15s subtitle=0.76 audio=0.43s
+18:26:35 play 101813 Atreus wait=0.84s subtitle=0.62 audio=0.62s
+18:26:45 play 101816 Atreus wait=0.33s subtitle=1.13 audio=1.11s
+18:26:51 play 101818 Atreus wait=0.08s subtitle=0.48 audio=0.24s
+18:26:52 play 101819 Atreus wait=0.31s subtitle=0.75 audio=0.81s
+18:26:54 play 101820 Kratos wait=0.44s subtitle=2.43 audio=2.16s
+18:26:59 play 123423 Kratos wait=0.93s subtitle=0.47 audio=0.54s
+18:27:00 translate error AttributeError 
+18:27:00 play 114279 Atreus wait=0.83s subtitle=0.56 audio=0.54s
+18:27:03 play 101834 Kratos wait=1.12s subtitle=0.92 audio=0.92s
+18:27:06 play 101830 Atreus wait=3.09s subtitle=3.47 audio=2.50s
+18:27:10 play 101831 Atreus wait=2.95s subtitle=3.74 audio=2.71s
+18:27:12 play 101832 Kratos wait=0.86s subtitle=0.67 audio=0.51s
+18:27:15 play 101833 Kratos wait=1.97s subtitle=2.41 audio=2.35s
+18:27:19 play 101889 Atreus wait=1.73s subtitle=1.65 audio=1.64s
+18:27:20 play 101891 Kratos wait=1.10s subtitle=0.72 audio=0.72s
+18:27:22 play 101892 Kratos wait=1.49s subtitle=0.83 audio=0.82s
+18:27:22 play 101893 Kratos wait=0.28s subtitle=1.03 audio=1.12s
+18:27:24 play 101894 Atreus wait=0.08s subtitle=0.37 audio=0.34s
+18:27:26 play 116173 Atreus wait=0.96s subtitle=0.80 audio=0.43s
+18:27:34 play 113750 Atreus wait=1.28s subtitle=0.61 audio=0.49s
+18:27:44 play 116126 Atreus wait=1.10s subtitle=1.55 audio=0.87s
+18:27:53 play 101821 Atreus wait=1.20s subtitle=1.93 audio=1.92s
+18:27:55 play 101822 Kratos wait=0.33s subtitle=1.91 audio=1.20s
+18:28:00 play 101845 Atreus wait=2.32s subtitle=2.58 audio=2.12s
+18:28:08 play 101825 Atreus wait=0.26s subtitle=0.77 audio=0.77s
+18:28:09 play 101826 Kratos wait=0.09s subtitle=0.55 audio=0.38s
+18:28:10 play 101827 Atreus wait=0.23s subtitle=0.80 audio=0.77s
+18:28:58 play 123462 Atreus wait=1.47s subtitle=3.11 audio=3.09s
+18:29:09 play 101851 Atreus wait=2.33s subtitle=1.71 audio=1.70s
+18:29:15 play 101853 Atreus wait=0.28s subtitle=1.15 audio=1.12s
+18:29:17 play 120012 Sindri wait=2.06s subtitle=0.95 audio=0.93s
+18:29:47 play 120191 Sindri wait=2.01s subtitle=1.32 audio=0.81s
+18:29:47 play 120192 Sindri wait=0.05s subtitle=0.96 audio=0.96s
+18:30:00 play 120496 Sindri wait=2.03s subtitle=1.39 audio=1.23s
+18:30:14 play 101852 Atreus wait=0.45s subtitle=1.77 audio=1.75s
+18:31:01 play 101854 Atreus wait=0.17s subtitle=0.69 audio=0.68s
+18:31:17 play 101855 Atreus wait=0.16s subtitle=0.61 audio=0.60s
+18:31:18 play 101856 Kratos wait=0.25s subtitle=1.05 audio=1.03s
+18:31:20 play 101857 Atreus wait=0.11s subtitle=0.56 audio=0.48s
+18:31:22 play 101858 Atreus wait=0.09s subtitle=0.64 audio=0.43s
+18:31:33 play 101859 Kratos wait=0.35s subtitle=1.57 audio=1.56s
+18:31:35 play 101860 Atreus wait=0.16s subtitle=0.66 audio=0.65s
+18:31:38 play 101861 Atreus wait=0.50s subtitle=2.12 audio=2.08s
+18:31:41 play 101862 Atreus wait=0.17s subtitle=0.90 audio=0.89s
+18:31:58 play 101863 Atreus wait=0.06s subtitle=0.32 audio=0.26s
+18:31:59 play 101864 Kratos wait=0.12s subtitle=0.51 audio=0.49s
+18:32:00 play 101865 Kratos wait=0.15s subtitle=0.68 audio=0.80s
+18:32:02 play 101866 Atreus wait=0.30s subtitle=1.78 audio=1.73s
+18:32:05 play 101699 Atreus wait=0.87s subtitle=1.68 audio=0.78s
+18:32:07 play 101706 Kratos wait=1.01s subtitle=0.69 audio=0.69s
+18:32:09 play 101700 Atreus wait=0.27s subtitle=2.37 audio=1.36s
+18:32:14 play 101707 Kratos wait=1.99s subtitle=0.64 audio=0.90s
+18:32:15 play 101701 Atreus wait=0.18s subtitle=1.16 audio=0.94s
+18:32:17 play 101702 Atreus wait=0.17s subtitle=0.99 audio=0.87s
+18:32:24 play 101704 Atreus wait=1.44s subtitle=1.95 audio=1.20s
+18:32:26 drop late 101703 (7.2s)
+18:32:26 play 101708 Kratos wait=0.83s subtitle=0.48 audio=0.38s
+18:32:30 play 101705 Atreus wait=1.21s subtitle=3.29 audio=1.11s
+18:32:53 play 101867 Atreus wait=0.44s subtitle=1.83 audio=1.81s
+18:32:55 play 101868 Kratos wait=0.13s subtitle=0.22 audio=0.42s
+18:32:56 play 101869 Atreus wait=0.37s subtitle=0.98 audio=1.22s
+18:32:58 play 101870 Kratos wait=0.50s subtitle=2.89 audio=2.31s
+18:33:01 play 101871 Atreus wait=0.19s subtitle=0.99 audio=0.63s
+18:33:02 play 101872 Kratos wait=0.37s subtitle=1.71 audio=1.22s
+18:33:27 play 101873 Atreus wait=0.74s subtitle=2.83 audio=2.17s
+18:33:47 play 121464 Atreus wait=2.60s subtitle=1.78 audio=1.92s
+18:33:48 play 121465 Atreus wait=0.83s subtitle=1.97 audio=1.43s
+18:33:52 play 101915 Atreus wait=2.60s subtitle=3.08 audio=2.25s
+18:33:56 play 101916 Kratos wait=0.34s subtitle=0.72 audio=0.84s
+18:33:58 play 101917 Atreus wait=0.44s subtitle=0.78 audio=0.89s
+18:34:05 play 101918 Atreus wait=0.94s subtitle=3.44 audio=3.38s
+18:34:08 play 101919 Kratos wait=0.35s subtitle=1.43 audio=1.16s
+18:34:09 translate error AttributeError 
+18:34:11 translate error AttributeError 
+18:34:13 play 115164 Atreus wait=2.22s subtitle=1.02 audio=0.90s
+18:34:20 play 114367 Atreus wait=1.08s subtitle=0.69 audio=0.56s
+18:34:28 play 116126 Atreus wait=1.00s subtitle=1.55 audio=0.87s
+18:34:55 play 101920 Atreus wait=0.12s subtitle=1.77 audio=1.77s
+18:35:02 play 101923 Atreus wait=0.64s subtitle=1.64 audio=1.62s
+18:35:04 play 101924 Atreus wait=0.15s subtitle=0.50 audio=0.39s
+18:35:09 play 110926 Kratos wait=3.36s subtitle=? audio=1.36s
+18:35:15 play 116126 Atreus wait=0.53s subtitle=1.55 audio=0.87s
+18:35:30 play 113763 Atreus wait=2.33s subtitle=0.84 audio=0.89s
+18:35:32 play 101921 Atreus wait=0.10s subtitle=1.36 audio=1.40s
+18:35:34 play 101922 Kratos wait=0.48s subtitle=1.20 audio=1.14s
+18:35:46 play 101925 Atreus wait=1.00s subtitle=3.20 audio=2.97s
+18:35:49 play 101926 Atreus wait=0.53s subtitle=1.59 audio=1.50s
+18:35:51 play 101928 Kratos wait=0.47s subtitle=1.20 audio=1.08s
+18:36:01 play 111714 Atreus wait=2.82s subtitle=? audio=0.63s
+18:36:20 play 121464 Atreus wait=1.32s subtitle=1.78 audio=1.92s
+18:36:21 play 121465 Atreus wait=0.35s subtitle=1.97 audio=1.43s
+18:36:24 play 121466 Atreus wait=0.23s subtitle=0.79 audio=0.93s
+18:36:26 play 121467 Kratos wait=0.30s subtitle=1.66 audio=1.26s
+18:36:29 play 121533 Kratos wait=1.06s subtitle=0.50 audio=0.49s
+18:36:32 play 121535 Kratos wait=0.81s subtitle=0.89 audio=0.89s
+18:36:32 play 121534 Kratos wait=3.17s subtitle=? audio=1.29s
+18:36:33 play 101935 Atreus wait=1.13s subtitle=0.50 audio=0.30s
+18:36:35 play 101936 Atreus wait=2.52s subtitle=1.97 audio=1.95s
+18:36:41 play 101882 Kratos wait=1.66s subtitle=0.75 audio=0.73s
+18:36:43 play 101883 Atreus wait=2.19s subtitle=2.95 audio=1.91s
+18:36:45 play 101884 Atreus wait=0.65s subtitle=2.92 audio=1.62s
+18:36:50 play 101885 Atreus wait=0.45s subtitle=1.42 audio=1.44s
+18:36:54 play 101908 Atreus wait=0.96s subtitle=0.65 audio=0.30s
+18:37:01 play 101910 Atreus wait=3.24s subtitle=7.99 audio=3.63s
+18:37:06 drop late 101909 (9.7s)
+18:37:09 play 101911 Kratos wait=3.04s subtitle=3.87 audio=3.85s
+18:37:14 play 101913 Kratos wait=1.90s subtitle=1.26 audio=1.25s
+18:37:15 play 101914 Atreus wait=0.97s subtitle=0.78 audio=0.32s
+18:37:17 drop late 101912 (6.4s)
+18:37:18 play 101948 Atreus wait=1.67s subtitle=0.77 audio=0.48s
+18:37:25 play 101949 Atreus wait=0.20s subtitle=0.64 audio=0.63s
+18:37:28 play 101950 Atreus wait=0.39s subtitle=1.66 audio=0.96s
+18:37:36 play 101951 Atreus wait=0.05s subtitle=0.48 audio=0.49s
+18:37:37 play 101952 Kratos wait=0.18s subtitle=0.37 audio=0.56s
+18:37:38 play 101953 Atreus wait=0.34s subtitle=1.49 audio=1.32s
+18:37:40 play 101954 Atreus wait=0.50s subtitle=2.32 audio=1.97s
+18:37:43 play 101955 Atreus wait=0.44s subtitle=1.53 audio=1.51s
+18:37:45 play 101956 Kratos wait=0.22s subtitle=1.25 audio=0.78s
+18:37:46 play 101957 Atreus wait=0.47s subtitle=1.12 audio=1.09s
+18:37:47 play 101958 Kratos wait=0.48s subtitle=1.40 audio=1.19s
+18:37:52 play 101959 Atreus wait=0.46s subtitle=2.32 audio=1.32s
+18:37:55 play 101960 Kratos wait=0.31s subtitle=0.75 audio=0.84s
+18:37:59 play 101961 Atreus wait=0.08s subtitle=0.90 audio=0.92s
+18:38:06 play 116126 Atreus wait=1.03s subtitle=1.55 audio=0.87s
+18:38:21 play 114527 Atreus wait=1.06s subtitle=0.67 audio=0.66s
+18:38:37 play 116171 Atreus wait=1.25s subtitle=1.18 audio=0.63s
+18:38:49 play 115875 Atreus wait=1.00s subtitle=0.93 audio=0.92s
+18:38:57 play 101962 Kratos wait=0.45s subtitle=1.41 audio=1.40s
+18:38:59 play 101963 Atreus wait=0.33s subtitle=1.16 audio=1.14s
+18:39:01 play 101964 Kratos wait=0.33s subtitle=0.69 audio=0.72s
+18:39:01 play 101965 Atreus wait=0.13s subtitle=0.41 audio=0.39s
+18:39:13 play 101966 Atreus wait=0.51s subtitle=1.47 audio=1.06s
+18:40:16 play 115155 Atreus wait=1.69s subtitle=0.66 audio=0.53s
+18:40:24 play 114557 Atreus wait=1.75s subtitle=0.84 audio=0.65s
+18:41:12 play 101972 Atreus wait=2.28s subtitle=1.93 audio=1.92s
+18:41:12 play 101973 Kratos wait=0.32s subtitle=0.98 audio=0.93s
+18:41:30 play 101974 Atreus wait=0.22s subtitle=0.95 audio=0.93s
+18:41:32 play 101975 Kratos wait=0.21s subtitle=0.55 audio=0.49s
+18:41:33 play 101976 Atreus wait=0.41s subtitle=1.64 audio=1.60s
+18:41:35 play 101977 Atreus wait=0.21s subtitle=0.50 audio=0.82s
+18:41:37 play 101978 Kratos wait=0.72s subtitle=2.97 audio=2.96s
+18:41:40 play 101979 Atreus wait=0.16s subtitle=0.71 audio=0.47s
+18:42:11 play 101709 Atreus wait=0.71s subtitle=0.57 audio=0.34s
+18:42:12 play 101711 Kratos wait=0.86s subtitle=0.61 audio=0.49s
+18:42:13 play 101710 Atreus wait=0.11s subtitle=1.00 audio=0.58s
+18:42:14 play 101980 Atreus wait=0.29s subtitle=2.33 audio=0.87s
+18:42:23 play 101712 Kratos wait=0.12s subtitle=1.28 audio=0.38s
+18:43:18 play 101984 Atreus wait=0.26s subtitle=0.79 audio=0.54s
+18:43:20 play 101985 Kratos wait=0.58s subtitle=1.76 audio=1.68s
+18:43:22 play 101986 Atreus wait=0.35s subtitle=0.88 audio=0.82s
+18:43:25 play 101987 Atreus wait=0.22s subtitle=0.89 audio=0.75s
+18:43:32 play 101713 Kratos wait=0.34s subtitle=0.88 audio=0.87s
+18:44:07 play 101990 Atreus wait=0.13s subtitle=2.16 audio=0.57s
+18:44:10 play 101991 Kratos wait=0.16s subtitle=0.49 audio=0.34s
+18:44:45 play 101992 Atreus wait=0.27s subtitle=0.92 audio=0.90s
+18:44:47 play 101993 Atreus wait=0.72s subtitle=1.97 audio=1.95s
+18:45:42 play 101996 Atreus wait=0.76s subtitle=1.79 audio=1.78s
+18:45:44 play 101997 Atreus wait=1.00s subtitle=1.69 audio=1.83s
+18:45:45 translate error AttributeError 
+18:45:46 play 101998 Kratos wait=0.55s subtitle=1.20 audio=1.20s
+18:45:47 play 101999 Atreus wait=0.23s subtitle=0.50 audio=0.48s
+18:46:26 play 102000 Atreus wait=0.25s subtitle=0.55 audio=0.84s
+18:46:36 play 102001 Kratos wait=1.38s subtitle=2.45 audio=2.91s
+18:46:38 play 102002 Atreus wait=0.14s subtitle=0.75 audio=0.47s
+18:46:39 play 102003 Kratos wait=0.23s subtitle=1.25 audio=0.72s
+18:46:41 play 102004 Atreus wait=0.15s subtitle=0.50 audio=0.49s
+18:47:01 play 116591 Atreus wait=1.15s subtitle=0.78 audio=0.78s
+18:47:06 play 115156 Atreus wait=0.78s subtitle=0.65 audio=0.43s
+18:47:30 play 116137 Atreus wait=1.16s subtitle=1.57 audio=1.12s
+18:47:39 play 116017 Atreus wait=2.89s subtitle=1.32 audio=1.19s
+18:47:39 play 116018 Atreus wait=0.57s subtitle=1.64 audio=1.62s
+18:47:44 play 110581 Kratos wait=2.43s subtitle=1.46 audio=1.27s
+18:47:47 play 116168 Atreus wait=1.15s subtitle=0.72 audio=0.66s
+18:47:51 play 116021 Atreus wait=0.12s subtitle=0.73 audio=0.45s
+18:48:07 play 116126 Atreus wait=0.87s subtitle=1.55 audio=0.87s
+18:48:09 play 116023 Atreus wait=0.11s subtitle=1.40 audio=1.36s
+18:48:14 play 110701 Kratos wait=2.12s subtitle=1.54 audio=1.54s
+18:48:25 play 116167 Atreus wait=1.03s subtitle=1.13 audio=0.43s
+18:48:54 play 116126 Atreus wait=0.28s subtitle=1.55 audio=0.87s
+18:49:00 play 115964 Atreus wait=1.18s subtitle=0.87 audio=0.78s
+18:49:26 play 116172 Atreus wait=0.15s subtitle=0.80 audio=0.43s
+18:49:34 play 114537 Atreus wait=0.90s subtitle=0.66 audio=0.65s
+18:49:38 play 114400 Atreus wait=2.29s subtitle=1.18 audio=1.16s
+18:49:46 play 116169 Atreus wait=0.94s subtitle=1.24 audio=0.84s
+18:49:54 play 113930 Atreus wait=1.17s subtitle=2.58 audio=1.22s
+18:50:03 play 102006 Atreus wait=0.78s subtitle=1.00 audio=0.49s
+18:50:05 play 102007 Kratos wait=0.30s subtitle=1.00 audio=0.99s
+18:50:13 play 102005 Atreus wait=1.24s subtitle=2.14 audio=1.56s
+18:50:32 play 102008 Atreus wait=0.09s subtitle=2.11 audio=2.06s
+18:50:34 play 102009 Kratos wait=0.30s subtitle=1.25 audio=1.22s
+18:50:47 play 102010 Atreus wait=0.11s subtitle=0.42 audio=0.32s
+18:50:49 play 102011 Atreus wait=1.07s subtitle=3.33 audio=3.51s
+18:51:07 play 102012 Atreus wait=0.64s subtitle=2.03 audio=2.02s
+18:51:15 play 102013 Atreus wait=0.35s subtitle=2.75 audio=2.69s
+18:51:20 play 102014 Kratos wait=0.11s subtitle=0.66 audio=0.42s
+18:51:21 play 102015 Kratos wait=0.47s subtitle=0.82 audio=0.81s
+18:51:22 play 102016 Atreus wait=0.14s subtitle=0.39 audio=0.38s
+18:51:24 play 102017 Kratos wait=0.29s subtitle=0.94 audio=0.93s
+18:51:31 play 102018 Kratos wait=0.51s subtitle=1.69 audio=1.06s
+18:51:33 play 102019 Atreus wait=0.18s subtitle=0.55 audio=0.65s
+18:51:35 play 102020 Atreus wait=0.54s subtitle=2.02 audio=1.59s
+18:51:37 play 102021 Atreus wait=0.26s subtitle=1.02 audio=0.92s
+18:51:39 play 102022 Kratos wait=0.59s subtitle=2.19 audio=1.86s
+18:51:49 play 117060 Kratos wait=1.12s subtitle=1.22 audio=1.09s
+18:52:11 play 102025 Kratos wait=0.42s subtitle=1.25 audio=1.03s
+18:52:13 play 102026 Atreus wait=0.12s subtitle=0.54 audio=0.51s
+18:52:14 play 102027 Kratos wait=0.28s subtitle=0.54 audio=0.53s
+18:52:15 play 110118 Atreus wait=1.58s subtitle=2.24 audio=1.77s
+18:52:19 play 102028 Atreus wait=0.62s subtitle=2.45 audio=1.84s
+18:52:22 play 102029 Kratos wait=0.51s subtitle=2.15 audio=2.13s
+18:52:24 play 102030 Atreus wait=0.04s subtitle=0.39 audio=0.24s
+18:52:27 play 102031 Atreus wait=0.22s subtitle=0.72 audio=0.84s
+18:52:32 play 102033 Atreus wait=0.19s subtitle=0.85 audio=0.54s
+18:52:35 play 102035 Atreus wait=0.69s subtitle=1.35 audio=1.38s
+18:52:44 play 116581 Atreus wait=0.81s subtitle=0.69 audio=0.39s
+18:52:48 play 115060 Atreus wait=1.63s subtitle=1.62 audio=0.80s
+18:52:52 play 116126 Atreus wait=0.95s subtitle=1.55 audio=0.87s
+18:53:15 play 114397 Atreus wait=0.92s subtitle=0.68 audio=0.70s
+18:53:32 play 113981 Atreus wait=2.06s subtitle=1.15 audio=1.14s
+18:53:39 play 114526 Atreus wait=1.04s subtitle=0.57 audio=0.63s
+18:53:46 play 115155 Atreus wait=0.74s subtitle=0.66 audio=0.53s
+18:53:52 play 116170 Atreus wait=0.91s subtitle=1.24 audio=0.63s
+18:54:09 play 113754 Atreus wait=0.79s subtitle=0.91 audio=0.89s
+18:54:26 play 102038 Atreus wait=0.85s subtitle=0.79 audio=0.39s
+18:54:26 play 102039 Atreus wait=0.26s subtitle=1.35 audio=0.82s
+18:55:13 play 102043 Kratos wait=0.18s subtitle=1.23 audio=0.94s
+18:55:15 play 102044 Atreus wait=0.61s subtitle=3.46 audio=2.75s
+18:55:27 play 102045 Atreus wait=0.12s subtitle=0.50 audio=0.48s
+18:55:28 play 102046 Atreus wait=0.17s subtitle=0.83 audio=0.81s
+18:55:30 play 102047 Atreus wait=0.22s subtitle=0.56 audio=0.77s
+18:55:32 play 102048 Atreus wait=0.13s subtitle=0.55 audio=0.53s
+18:55:35 play 102049 Atreus wait=0.47s subtitle=2.59 audio=2.43s
+18:55:38 play 102050 Kratos wait=0.24s subtitle=0.97 audio=0.96s
+18:55:39 play 102051 Kratos wait=0.44s subtitle=2.04 audio=2.02s
+18:55:42 play 102052 Kratos wait=0.45s subtitle=1.71 audio=1.71s
+18:55:44 play 102053 Atreus wait=0.32s subtitle=1.54 audio=1.26s
+18:55:45 play 102054 Kratos wait=0.37s subtitle=1.23 audio=1.22s
+18:55:47 play 102055 Kratos wait=0.21s subtitle=0.92 audio=0.92s
+18:55:56 play 110924 Kratos wait=2.48s subtitle=? audio=1.16s
+18:56:01 play 116126 Atreus wait=0.87s subtitle=1.55 audio=0.87s
+18:56:28 play 102056 Atreus wait=0.14s subtitle=0.48 audio=0.51s
+18:56:29 play 102057 Kratos wait=0.27s subtitle=1.04 audio=0.96s
+18:56:30 play 102058 Kratos wait=0.26s subtitle=1.07 audio=0.97s
+18:56:47 play 102060 Atreus wait=0.10s subtitle=2.34 audio=2.29s
+18:56:50 play 102061 Kratos wait=0.16s subtitle=0.69 audio=0.68s
+18:57:01 play 115357 Atreus wait=0.90s subtitle=0.75 audio=0.56s
+18:57:08 play 116168 Atreus wait=0.92s subtitle=0.72 audio=0.66s
+18:57:18 play 110918 Kratos wait=1.07s subtitle=0.95 audio=0.93s
+18:57:46 play 114525 Atreus wait=1.24s subtitle=0.64 audio=0.63s
+18:58:04 play 102062 Atreus wait=0.44s subtitle=1.30 audio=1.29s
+18:58:42 play 102064 Atreus wait=0.50s subtitle=3.43 audio=2.43s
+18:58:46 play 102065 Kratos wait=0.21s subtitle=1.50 audio=1.00s
+18:59:01 play 102066 Atreus wait=0.09s subtitle=0.50 audio=0.36s
+18:59:02 play 102067 Atreus wait=0.23s subtitle=0.68 audio=0.68s
+18:59:03 play 102068 Atreus wait=0.17s subtitle=0.68 audio=0.66s
+18:59:04 play 102069 Kratos wait=0.15s subtitle=0.50 audio=0.48s
+18:59:45 play 112461 Atreus wait=2.67s subtitle=1.00 audio=0.97s
+19:00:18 play 102074 Atreus wait=0.05s subtitle=0.53 audio=0.27s
+19:00:19 translate error HTTPError 503
+19:00:27 play 102076 Atreus wait=0.41s subtitle=1.82 audio=1.78s
+19:00:28 translate error HTTPError 503
+19:00:29 play 102077 Kratos wait=0.06s subtitle=0.56 audio=0.30s
+19:00:40 play 102078 Atreus wait=0.14s subtitle=0.68 audio=0.66s
+19:00:41 play 102079 Kratos wait=0.33s subtitle=1.75 audio=1.50s
+19:00:45 play 102080 Atreus wait=0.34s subtitle=2.41 audio=1.57s
+19:00:46 translate error HTTPError 503
+19:00:48 play 102081 Atreus wait=0.36s subtitle=1.78 audio=1.75s
+19:00:50 play 102082 Kratos wait=0.26s subtitle=1.27 audio=1.26s
+19:00:51 play 102083 Atreus wait=0.02s subtitle=0.50 audio=0.49s
+19:00:53 play 102084 Kratos wait=0.38s subtitle=1.71 audio=1.70s
+19:00:55 play 102085 Atreus wait=0.26s subtitle=0.90 audio=0.89s
+19:00:58 play 102086 Kratos wait=0.52s subtitle=2.36 audio=2.35s
+19:01:01 play 101714 Atreus wait=0.74s subtitle=0.56 audio=0.53s
+19:01:03 play 101715 Kratos wait=0.12s subtitle=0.83 audio=0.57s
+19:01:05 play 101716 Kratos wait=0.17s subtitle=0.62 audio=0.75s
+19:01:06 play 101717 Kratos wait=0.16s subtitle=0.75 audio=0.77s
+19:01:19 play 102089 Atreus wait=0.17s subtitle=0.87 audio=0.63s
+19:01:22 play 102090 Kratos wait=0.41s subtitle=1.48 audio=1.47s
+19:01:23 translate error HTTPError 503
+19:01:23 play 102091 Atreus wait=0.23s subtitle=1.05 audio=0.85s
+19:01:31 play 102092 Atreus wait=0.17s subtitle=2.50 audio=0.85s
+19:01:39 play 101718 Atreus wait=0.15s subtitle=0.89 audio=0.60s
+19:01:40 play 101721 Kratos wait=0.21s subtitle=0.63 audio=0.58s
+19:01:56 play 101719 Atreus wait=0.17s subtitle=0.50 audio=0.48s
+19:01:56 play 101722 Kratos wait=0.13s subtitle=0.61 audio=0.39s
+19:01:59 play 101723 Kratos wait=0.99s subtitle=4.19 audio=2.79s
+19:02:15 play 101723 Kratos wait=0.90s subtitle=4.19 audio=2.79s
+19:02:19 play 101720 Atreus wait=0.14s subtitle=0.47 audio=0.49s
+19:02:32 play 102094 Kratos wait=0.15s subtitle=0.50 audio=0.48s
+19:02:33 play 102095 Kratos wait=0.46s subtitle=1.44 audio=1.43s
+19:02:34 play 102096 Kratos wait=0.34s subtitle=1.27 audio=1.16s
+19:02:36 play 102097 Atreus wait=0.13s subtitle=0.45 audio=0.49s
+19:02:49 play 101724 Kratos wait=0.17s subtitle=0.77 audio=0.73s
+19:02:49 play 101727 Atreus wait=0.16s subtitle=0.57 audio=0.56s
+19:02:53 play 101728 Atreus wait=0.12s subtitle=1.10 audio=0.43s
+19:02:57 play 101725 Kratos wait=0.19s subtitle=0.69 audio=0.68s
+19:02:59 play 101726 Kratos wait=0.45s subtitle=1.83 audio=1.81s
+19:03:01 play 101729 Atreus wait=0.22s subtitle=1.07 audio=0.57s
+19:03:07 play 115164 Atreus wait=1.39s subtitle=1.02 audio=0.90s
+19:03:09 play 102098 Atreus wait=0.27s subtitle=0.91 audio=0.89s
+19:03:17 play 102099 Kratos wait=0.85s subtitle=2.58 audio=2.22s
+19:03:20 play 102100 Atreus wait=0.22s subtitle=0.58 audio=0.45s
+19:03:26 play 114530 Atreus wait=0.72s subtitle=0.50 audio=0.48s
+19:03:27 translate error HTTPError 503
+19:03:27 play 102101 Kratos wait=0.44s subtitle=1.94 audio=1.06s
+19:03:30 play 102102 Atreus wait=0.81s subtitle=1.84 audio=1.83s
+19:03:31 play 102103 Kratos wait=0.67s subtitle=2.43 audio=1.95s
+19:03:33 play 102104 Atreus wait=0.06s subtitle=0.98 audio=0.98s
+19:03:35 play 102105 Kratos wait=0.53s subtitle=2.34 audio=1.77s
+19:03:37 play 102106 Kratos wait=0.21s subtitle=0.88 audio=0.78s
+19:03:40 play 102107 Atreus wait=0.18s subtitle=0.74 audio=0.72s
+19:03:48 play 102108 Atreus wait=0.39s subtitle=1.31 audio=1.30s
+19:04:10 play 101730 Kratos wait=0.13s subtitle=1.04 audio=0.49s
+19:04:28 play 101731 Kratos wait=0.25s subtitle=1.70 audio=0.93s
+19:04:28 translate error AttributeError 
+19:04:30 play 101738 Atreus wait=1.02s subtitle=1.57 audio=0.72s
+19:04:32 play 101739 Atreus wait=0.06s subtitle=1.36 audio=0.28s
+19:04:33 translate error HTTPError 503
+19:04:33 play 101740 Atreus wait=0.14s subtitle=1.11 audio=0.57s
+19:04:43 play 101741 Atreus wait=0.82s subtitle=3.77 audio=2.19s
+19:04:46 play 101742 Atreus wait=0.41s subtitle=1.58 audio=1.56s
+19:04:52 play 101743 Atreus wait=0.36s subtitle=3.90 audio=1.67s
+19:04:57 play 101744 Atreus wait=1.14s subtitle=5.64 audio=4.23s
+19:05:03 play 101745 Atreus wait=0.22s subtitle=2.59 audio=0.75s
+19:05:07 play 101746 Atreus wait=0.38s subtitle=4.16 audio=1.62s
+19:05:18 play 101732 Kratos wait=0.16s subtitle=1.43 audio=0.61s
+19:05:20 play 101747 Atreus wait=0.18s subtitle=1.40 audio=0.75s
+19:05:20 play 101733 Kratos wait=0.17s subtitle=1.23 audio=0.66s
+19:05:22 play 101734 Kratos wait=0.12s subtitle=1.23 audio=0.54s
+19:05:28 play 101735 Kratos wait=0.51s subtitle=3.14 audio=1.83s
+19:05:33 play 101748 Atreus wait=0.26s subtitle=2.40 audio=1.16s
+19:05:35 play 101736 Kratos wait=0.35s subtitle=2.62 audio=1.40s
+19:05:39 play 101737 Kratos wait=0.27s subtitle=1.77 audio=1.03s
+19:05:42 play 101749 Atreus wait=0.13s subtitle=1.14 audio=0.57s
+19:06:20 play 101750 Kratos wait=0.22s subtitle=0.87 audio=0.85s
+19:06:25 play 101751 Kratos wait=0.10s subtitle=0.47 audio=0.33s
+19:06:33 play 102113 Atreus wait=0.17s subtitle=1.23 audio=0.84s
+19:06:35 play 102114 Atreus wait=0.11s subtitle=1.01 audio=0.99s
+19:06:37 play 102115 Kratos wait=0.20s subtitle=0.84 audio=0.57s
+19:06:39 play 102116 Atreus wait=0.28s subtitle=1.24 audio=1.06s
+19:06:50 play 102117 Atreus wait=0.35s subtitle=1.20 audio=1.19s
+19:06:52 play 102118 Atreus wait=0.20s subtitle=0.89 audio=0.87s
+19:06:54 play 102119 Atreus wait=0.43s subtitle=1.48 audio=1.47s
+19:07:09 play 102120 Atreus wait=0.35s subtitle=1.75 audio=1.74s
+19:07:12 play 102121 Atreus wait=0.29s subtitle=1.21 audio=1.23s
+19:07:14 play 102122 Atreus wait=0.23s subtitle=1.77 audio=0.84s
+19:07:17 play 102123 Atreus wait=0.34s subtitle=1.18 audio=1.17s
+19:07:18 play 102124 Atreus wait=0.21s subtitle=1.16 audio=0.93s
+19:07:25 play 102125 Atreus wait=0.05s subtitle=1.16 audio=1.18s
+19:07:27 play 102126 Atreus wait=0.05s subtitle=0.98 audio=0.97s
+19:07:29 play 102127 Atreus wait=0.55s subtitle=3.90 audio=2.61s
+19:07:35 play 102128 Atreus wait=0.08s subtitle=0.56 audio=0.33s
+19:07:38 play 102129 Atreus wait=0.22s subtitle=0.84 audio=1.00s
+19:07:41 play 102130 Atreus wait=0.28s subtitle=1.00 audio=0.99s
+19:07:43 play 102131 Atreus wait=0.26s subtitle=1.19 audio=1.17s
+19:07:46 play 102132 Atreus wait=0.21s subtitle=1.09 audio=1.06s
+19:07:47 translate error HTTPError 429
+19:07:49 play 102133 Atreus wait=0.18s subtitle=0.94 audio=0.87s
+19:07:51 play 102134 Atreus wait=0.17s subtitle=0.68 audio=0.66s
+19:07:53 play 102135 Atreus wait=0.14s subtitle=0.86 audio=0.63s
+19:07:55 play 102136 Atreus wait=0.20s subtitle=0.86 audio=0.84s
+19:07:57 play 102137 Atreus wait=0.06s subtitle=1.41 audio=1.41s
+19:08:38 play 101752 Kratos wait=0.06s subtitle=1.16 audio=0.32s
+19:08:40 play 101753 Kratos wait=0.04s subtitle=0.93 audio=0.21s
+19:08:42 play 101754 Kratos wait=0.12s subtitle=0.97 audio=0.68s
+19:08:44 play 101755 Kratos wait=0.32s subtitle=1.67 audio=0.97s
+19:08:46 play 101756 Kratos wait=0.26s subtitle=1.16 audio=1.08s
+19:08:48 play 101757 Kratos wait=0.22s subtitle=1.29 audio=0.82s
+19:08:55 drop late 101764 (5.5s)
+19:08:56 play 101758 Kratos wait=0.13s subtitle=1.01 audio=0.48s
+19:08:57 play 101759 Kratos wait=0.22s subtitle=1.49 audio=0.85s
+19:09:04 play 101760 Kratos wait=0.07s subtitle=1.12 audio=0.34s
+19:09:06 play 101765 Atreus wait=0.55s subtitle=5.55 audio=2.77s
+19:09:12 play 101766 Atreus wait=0.85s subtitle=6.32 audio=3.52s
+19:09:18 play 101761 Kratos wait=0.10s subtitle=1.05 audio=0.41s
+19:09:21 play 101762 Kratos wait=0.15s subtitle=1.53 audio=0.78s
+19:09:27 play 101767 Atreus wait=0.34s subtitle=1.79 audio=1.77s
+19:09:30 play 101768 Atreus wait=0.35s subtitle=1.97 audio=1.75s
+19:09:38 play 101763 Kratos wait=0.10s subtitle=1.04 audio=0.41s
+19:09:43 play 102138 Atreus wait=0.69s subtitle=3.67 audio=3.10s
+19:09:47 play 102139 Atreus wait=0.61s subtitle=3.09 audio=2.50s
+19:09:57 play 101769 Kratos wait=0.13s subtitle=0.54 audio=0.48s
+19:09:58 play 101770 Kratos wait=0.16s subtitle=0.60 audio=0.60s
+19:10:01 play 101771 Kratos wait=0.15s subtitle=0.70 audio=0.69s
+19:10:18 play 102140 Kratos wait=0.22s subtitle=0.74 audio=0.78s
+19:10:20 play 102141 Kratos wait=0.35s subtitle=1.41 audio=1.40s
+19:10:27 play 102142 Atreus wait=0.17s subtitle=0.63 audio=0.61s
+19:10:29 play 102143 Kratos wait=0.37s subtitle=1.41 audio=1.35s
+19:10:31 play 102144 Kratos wait=0.14s subtitle=0.59 audio=0.49s
+19:10:38 play 102152 Atreus wait=2.51s subtitle=1.13 audio=1.09s
+19:10:42 play 102153 Atreus wait=0.38s subtitle=1.17 audio=1.56s
+19:10:44 play 102154 Atreus wait=0.30s subtitle=0.95 audio=0.81s
+19:10:46 play 102155 Atreus wait=1.01s subtitle=2.13 audio=2.12s
+19:13:30 play 102150 Atreus wait=2.72s subtitle=3.82 audio=2.67s
+19:13:32 play 102151 Kratos wait=0.46s subtitle=2.99 audio=1.46s
+19:14:50 play 102156 Atreus wait=0.34s subtitle=1.00 audio=0.99s
+19:16:46 play 102157 Atreus wait=0.31s subtitle=1.00 audio=0.99s
+19:17:05 play 102163 Atreus wait=1.14s subtitle=0.91 audio=0.48s
+19:17:05 translate error HTTPError 503
+19:17:07 translate error HTTPError 503
+19:17:07 play 102164 Atreus wait=2.01s subtitle=1.63 audio=1.44s
+19:17:08 translate error HTTPError 503
+19:17:09 play 102165 Kratos wait=1.78s subtitle=1.00 audio=0.75s
+19:17:11 play 102166 Atreus wait=2.13s subtitle=1.77 audio=1.75s
+19:17:11 play 102187 Kratos wait=1.89s subtitle=1.10 audio=1.09s
+19:17:12 play 102188 Atreus wait=1.32s subtitle=0.52 audio=0.49s
+19:17:13 play 102189 Kratos wait=0.93s subtitle=0.96 audio=0.72s
+19:17:14 play 102190 Atreus wait=0.64s subtitle=1.00 audio=0.68s
+19:17:51 play 113208 Atreus wait=2.13s subtitle=1.15 audio=1.02s
+19:18:15 play 123423 Kratos wait=0.92s subtitle=0.47 audio=0.54s
+19:18:59 play 102161 Atreus wait=0.60s subtitle=1.19 audio=1.20s
+19:19:00 play 102162 Kratos wait=0.38s subtitle=0.75 audio=0.84s
+19:19:32 play 102167 Atreus wait=1.02s subtitle=3.47 audio=3.12s
+19:19:36 play 102168 Kratos wait=0.75s subtitle=1.43 audio=1.49s
+19:19:37 play 102169 Kratos wait=0.34s subtitle=1.01 audio=0.85s
+19:21:05 play 102175 Kratos wait=2.60s subtitle=1.44 audio=1.43s
+19:21:06 play 102176 Atreus wait=0.76s subtitle=0.50 audio=0.36s
+19:21:54 play 102191 Kratos wait=0.17s subtitle=0.72 audio=0.68s
+19:21:56 play 102192 Atreus wait=0.69s subtitle=3.24 audio=3.23s
+19:22:00 play 102193 Atreus wait=0.08s subtitle=0.50 audio=0.36s
+19:22:01 play 102194 Atreus wait=0.22s subtitle=0.63 audio=0.96s
+19:22:02 play 102195 Atreus wait=0.16s subtitle=1.17 audio=0.81s
+19:22:07 play 102198 Atreus wait=0.23s subtitle=1.66 audio=1.19s
+19:22:48 play 102199 Atreus wait=0.58s subtitle=2.14 audio=1.51s
+19:22:51 play 102200 Atreus wait=0.36s subtitle=0.97 audio=0.96s
+19:22:59 play 102201 Atreus wait=0.40s subtitle=1.31 audio=1.25s
+19:23:00 play 102202 Kratos wait=0.19s subtitle=0.77 audio=0.77s
+19:23:08 play 102203 Atreus wait=1.24s subtitle=4.21 audio=3.48s
+19:23:12 play 102204 Kratos wait=0.52s subtitle=1.72 audio=1.71s
+19:23:14 play 102205 Kratos wait=0.11s subtitle=0.50 audio=0.23s
+19:23:19 play 102206 Atreus wait=0.81s subtitle=1.72 audio=1.71s
+19:23:20 play 102207 Kratos wait=0.44s subtitle=1.38 audio=1.03s
+19:23:23 play 102208 Atreus wait=0.20s subtitle=0.55 audio=0.53s
+19:23:24 play 102209 Kratos wait=0.13s subtitle=0.48 audio=0.32s
+19:24:11 play 102212 Atreus wait=0.55s subtitle=1.50 audio=1.49s
+19:24:13 play 102213 Kratos wait=0.26s subtitle=0.71 audio=0.70s
+19:24:14 play 102214 Kratos wait=0.18s subtitle=0.58 audio=0.33s
+19:24:29 play 114248 Atreus wait=1.00s subtitle=1.41 audio=1.37s
+19:25:22 play 102215 Atreus wait=1.64s subtitle=2.69 audio=2.83s
+19:25:24 play 102216 Kratos wait=0.49s subtitle=0.99 audio=0.89s
+19:25:25 play 102217 Kratos wait=0.09s subtitle=0.51 audio=0.24s
+19:25:26 play 102218 Atreus wait=0.18s subtitle=0.68 audio=0.38s
+19:26:19 play 113192 Atreus wait=1.41s subtitle=0.50 audio=0.32s
+19:26:37 play 102224 Atreus wait=2.13s subtitle=2.44 audio=2.50s
+19:26:38 play 102225 Kratos wait=0.24s subtitle=0.90 audio=0.65s
+19:27:18 play 102228 Kratos wait=0.38s subtitle=0.98 audio=0.87s
+19:27:20 play 102229 Atreus wait=0.40s subtitle=1.13 audio=1.12s
+19:27:42 play 102230 Atreus wait=0.13s subtitle=0.79 audio=0.49s
+19:27:44 play 102231 Atreus wait=0.82s subtitle=2.44 audio=2.43s
+19:27:46 play 102232 Atreus wait=0.37s subtitle=0.94 audio=1.03s
+19:29:00 play 101969 Atreus wait=0.92s subtitle=0.66 audio=0.48s
+19:29:00 play 101970 Atreus wait=0.13s subtitle=0.54 audio=0.53s
+19:29:01 play 101971 Atreus wait=0.27s subtitle=1.02 audio=0.78s
+19:36:14 play 101772 Atreus wait=0.73s subtitle=0.64 audio=0.34s
+19:36:14 play 101773 Atreus wait=0.26s subtitle=1.05 audio=0.72s
+19:36:16 play 101779 Kratos wait=1.17s subtitle=1.01 audio=0.77s
+19:36:17 play 101774 Atreus wait=0.75s subtitle=2.15 audio=1.86s
+19:36:34 play 101774 Atreus wait=0.83s subtitle=2.15 audio=1.86s
+19:37:12 play 101775 Atreus wait=0.50s subtitle=1.37 audio=1.35s
+19:37:13 play 101780 Kratos wait=0.16s subtitle=0.59 audio=0.42s
+19:37:14 play 101776 Atreus wait=0.28s subtitle=1.23 audio=0.69s
+19:37:16 play 101777 Atreus wait=1.15s subtitle=2.67 audio=3.06s
+19:37:18 play 101781 Kratos wait=0.29s subtitle=0.56 audio=0.84s
+19:37:19 play 101778 Atreus wait=0.06s subtitle=1.07 audio=1.10s
+19:37:20 play 102236 Kratos wait=0.36s subtitle=1.46 audio=1.23s
+19:37:21 play 102237 Atreus wait=0.21s subtitle=0.73 audio=0.53s

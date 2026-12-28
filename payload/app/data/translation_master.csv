@@ -1,0 +1,150 @@
+﻿subtitle_id,start_ms,end_ms,duration_ms,speaker,event_name,english,thai_from_mod_exact,content_type,wem_id,bank,user_translation_th,translator_notes
+100000,1537,3447,1910,Kratos,vo_lvl_pro_s010_010_kra_stem,(angry scream),(เยงกดองวยความโกรธ),NON_SPEECH_KEEP_ORIGINAL,,vo_lvl_forest.sbp,(เสียงกรีดร้องด้วยความโกรธ),
+100001,56215,57543,1328,Kratos,,"Get in the boat, boy.",นเอไป เาห,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ขึ้นเรือไป เจ้าหนู,
+100002,49294,50366,1072,Atreus,vo_lvl_pro_s010_010_son_stem,Found some.,เจอของบางอางแว,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจอของบางอย่างแล้ว,
+100003,11520,12020,500,Kratos,vo_lvl_pro_s013_010_kra_stem,Boy.,เาห,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าหนู,
+100004,24030,24935,905,Kratos,,That is enough.,พอไแว,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,พอได้แล้ว,
+100006,4450,5550,1100,Kratos,vo_lvl_pro_s020_010_kra_stem,That was the last.,นเนนดาย,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,นั่นเป็นตัวสุดท้าย,
+100007,123960,124980,1020,Faye,,Find your way home.,หาทางกบานเย,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,หาทางกลับบ้านเสีย,
+100008,127410,128390,980,Faye,,You are free.,เาเนสระแว,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าเป็นอิสระแล้ว,
+100009,206470,207070,600,Faye,,Squeeze.,บใแน,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,บีบให้แน่น,
+100010,212380,212980,600,Faye,,This knife...,ดเม...,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,มีดเล่มนี้...,
+100011,215060,216340,1280,Faye,,It was hers.,เนของนาง,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เป็นของนาง,
+100012,218770,219560,790,Faye,,Now it is yours.,ดเนของเาแว,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,บัดนี้เป็นของเจ้าแล้ว,
+100013,226950,227610,660,Faye,,She taught you to hunt?,นางสอนเาาต,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,นางสอนเจ้าล่าสัตว์รึ,
+100014,230517,231243,726,Faye,,Show me.,แสดงใา,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,แสดงให้ข้าดู,
+100015,232900,233710,810,Faye,,Now.,เยว,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เดี๋ยวนี้,
+100016,258190,259500,1310,Faye,,You are hunting deer.,เาางากวาง,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้ากำลังล่ากวาง,
+100017,264750,266500,1750,Faye,,In the direction of deer.,ไปในศทางของกวาง,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ไปในทิศทางของกวาง,
+100018,43960,45730,1770,Atreus,vo_lvl_pro_s020_010_son_stem,"Lo, there do I see my Mother,",เด าเนานแของาน,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ดูเถิด ข้าเห็นท่านแม่ของข้าที่นั่น,
+100019,49710,51990,2280,Faye,,"Lo, there do I see my Father,",เด าเนานอของา ณ แงน,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ดูเถิด ข้าเห็นท่านพ่อของข้า ณ ที่แห่งนั้น,
+100020,57470,59560,2090,Faye,,"Lo, there do they call to me.",เด พวกเขาเยกา ณ แงน,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ดูเถิด พวกเขาเรียกข้า ณ ที่แห่งนั้น,
+100021,68120,69460,1340,Faye,,"Lo, there do they call to me.",เด พวกเขาเยกา ณ แงน,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ดูเถิด พวกเขาเรียกข้า ณ ที่แห่งนั้น,
+100022,76730,78340,1610,Faye,,"Lo, there do they call to me.",เด พวกเขาเยกา ณ แงน,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ดูเถิด พวกเขาเรียกข้า ณ ที่แห่งนั้น,
+100023,79640,80930,1290,Faye,,"Lo, there do they call to me.",เด พวกเขาเยกา ณ แงน,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ดูเถิด พวกเขาเรียกข้า ณ ที่แห่งนั้น,
+100024,82600,83950,1350,Faye,,"Lo, there do they call to me.",เด พวกเขาเยกา ณ แงน,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ดูเถิด พวกเขาเรียกข้า ณ ที่แห่งนั้น,
+100025,101710,102540,830,Faye,,She’s ready.,นางพอมแว,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,นางพร้อมแล้ว,
+100026,199200,200100,900,Faye,,I’m sorry...,าขอโทษ...,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ข้าขอโทษ...,
+100027,229638,230500,862,Faye,,What she knew.,งนาง,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,สิ่งที่นางรู้,
+100028,232450,232800,350,Atreus,,Now?,ตอนหอ?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ตอนนี้หรือ?,
+100029,257390,258140,750,Atreus,,What’re we hunting?,เราางาอะไรน?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เรากำลังล่าอะไรกัน?,
+100030,263660,264270,610,Atreus,,Which way?,ไปทางไหน?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ไปทางไหน?,
+100031,267790,271280,3490,Atreus,,Okay...? Uhh… this way—,ตกลง...? เอ... ทาง—,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ตกลง...? เอ่อ... ทางนี้—,
+100032,820,1452,632,Kratos,vo_lvl_pro_s023_010_kra_stem,Boy.,เาห,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าหนู,
+100033,2263,3248,985,Kratos,,You missed these.,เาพลาดพวกไป,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าพลาดพวกนี้ไป,
+100034,14680,16043,1363,Kratos,,Your mother taught you well.,แของเาสอนมา,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,แม่ของเจ้าสอนมาดี,
+100035,4920,5394,474,Atreus,vo_lvl_pro_s023_010_son_stem,Huh…,อ...,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,หือ...,
+100036,5980,6470,490,Kratos,,Close...,ใกเยง...,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ใกล้เคียง...,
+100037,7090,8041,951,Kratos,,but also not deer.,แไใกวาง,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,แต่ก็ไม่ใช่กวาง,
+100038,8740,9244,504,Kratos,,See?,เนไหม?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เห็นไหม?,
+100039,9840,10690,850,Kratos,,Tips are too wide.,ปลายยอดกางเนไป,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ปลายเขากว้างเกินไป,
+100040,12420,13022,602,Atreus,,Mountain goat?,แพะเขาหอ?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,แพะภูเขาหรือ?,
+100041,19340,19956,616,Atreus,,Yeah...,ใ...,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ใช่...,
+100042,576,1515,939,Atreus,vo_lvl_pro_s030_010_son_stem,There it is!,นไง!,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,นั่นไง!,
+100043,17682,18757,1075,Atreus,,I’m sorry…,าขอโทษ...,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ข้าขอโทษ...,
+100044,1551,2087,536,Kratos,vo_lvl_pro_s030_010_kra_stem,HOLD.,หด,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,หยุด,
+100045,6030,7270,1240,Kratos,,What are you doing?,เาางาอะไร?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้ากำลังทำอะไร?,
+100046,7620,11158,3538,Kratos,,Now its guard is up! Only fire…,ตอนนระงวแว! จงง...,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ตอนนี้มันระวังตัวแล้ว! จงยิง...,
+100047,12739,14048,1309,Kratos,,Only fire,จงง,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,จงยิง,
+100048,14632,16766,2134,Kratos,,when I tell you to fire.,อเอางใเานไก,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ก็ต่อเมื่อข้าสั่งให้เจ้าลั่นไก,
+100049,19100,20190,1090,Kratos,,Do not be sorry.,อาไเยใจไป,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,อย่าได้เสียใจไป,
+100050,21280,22698,1418,Kratos,,Be better.,จงเนคนกาเม,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,จงเป็นคนที่ดีกว่าเดิม,
+100051,24010,24720,710,Kratos,,Find it.,หาใเจอ,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,หาให้เจอ,
+100052,29790,30935,1145,Kratos,,Find.,หา,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,หา,
+100053,31850,32561,711,Kratos,,It.,น,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,มัน,
+100054,5352,5871,519,Atreus,vo_lvl_pro_s050_010_son_stem,Look.,น,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ดูนั่น,
+100055,11095,12519,1424,Atreus,,Can I have my bow back now?,าขอธนไหอง,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ข้าขอธนูคืนได้หรือยัง,
+100056,18902,20204,1302,Kratos,,We should get closer.,เราควรเาไปใกกา,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เราควรเข้าไปใกล้กว่านี้,
+100057,13245,14998,1753,Kratos,vo_lvl_pro_s050_010_kra_stem,Can you hit it from here?,เาจะงจากตรงไหอไ,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าจะยิงจากตรงนี้ได้หรือไม่,
+100058,3700,4860,1160,Kratos,vo_lvl_pro_s060_010_kra_stem,Wait for my mark...,รอญญาณจากา...,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,รอสัญญาณจากข้า...,
+100059,6490,7281,791,Kratos,,Relax.,อนคลายเย,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ผ่อนคลายเสีย,
+100060,7680,9694,2014,Kratos,,Do not think of it as an animal.,อาดานเนต,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,อย่าคิดว่ามันเป็นสัตว์,
+100061,3210,3710,500,Kratos,vo_lvl_pro_s060_030_kra_stem,Good.,,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ดี,
+100062,2280,2950,670,Atreus,vo_lvl_pro_s060_030_son_stem,I got it.,าาไแว,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ข้าทำได้แล้ว,
+100063,5040,6702,1662,Kratos,vo_lvl_pro_s065_010_kra_stem,Your knife...,ดของเา...,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,มีดของเจ้า...,
+100064,10793,12048,1255,Kratos,,No.,ไ,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ไม่,
+100065,12310,14212,1902,Kratos,,Finish what you started.,จงางเาเมไใจบ,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,จงทำสิ่งที่เจ้าเริ่มไว้ให้จบ,
+100066,82190,83637,1447,Atreus,,Atreus!,อเทรส!,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,อาเทรอัส!,
+100067,95320,97400,2080,Kratos,,We have no choice.,เราไทางเอกน,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เราไม่มีทางเลือกอื่น,Thai dialogue explicitly supplied by user on 2026-12-18.
+100068,30070,31655,1585,Atreus,vo_lvl_pro_s065_010_son_stem,I can’t…,าาไไ...,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ข้าทำไม่ได้...,Thai dialogue explicitly supplied by user on 2026-12-18.
+100069,56315,57583,1268,Atreus,,I…,า...,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ข้า...,Thai dialogue explicitly supplied by user on 2026-12-18.
+100070,93575,95650,2075,Atreus,,We’re going to fight that?!?,เราจะองบวนะหอ?!?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เราจะสู้กับตัวนั้นเนี่ยนะ?!?,Thai dialogue explicitly supplied by user on 2026-12-18.
+100071,18350,18860,510,Kratos,vo_lvl_pro_s072_010_kra_stem,Boy!,เาห!,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าหนู!,Thai dialogue explicitly supplied by user on 2026-12-18.
+100072,28520,28780,260,Kratos,,BOY!,เาห!,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าหนู!,Thai dialogue explicitly supplied by user on 2026-12-18.
+100073,29310,31030,1720,Kratos,,"Look at me! Look at me, boy!",มองา! มองา เาห!,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,มองข้า! มองข้า เจ้าหนู!,Thai dialogue explicitly supplied by user on 2026-12-18.
+100074,31470,31900,430,Kratos,,Boy --,เาห --,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าหนู --,Thai dialogue explicitly supplied by user on 2026-12-18.
+100075,32560,33220,660,Kratos,,look at me!,มองา!,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,มองข้า!,Thai dialogue explicitly supplied by user on 2026-12-18.
+100076,43200,44500,1300,Kratos,,You are not ready.,เางไพอม,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้ายังไม่พร้อม,Thai dialogue explicitly supplied by user on 2026-12-18.
+100077,59600,60970,1370,Kratos,,We are going home.,เราจะกบานน,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เราจะกลับบ้าน,Thai dialogue explicitly supplied by user on 2026-12-18.
+100078,71093,73690,2597,Kratos,,You are NOT ready.,เางไพอม,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้ายังไม่พร้อม,Thai dialogue explicitly supplied by user on 2026-12-18.
+100079,15090,16100,1010,Atreus,vo_lvl_pro_s072_010_son_stem,RAAAA!,าก!,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,อ๊ากกกก!,Thai dialogue explicitly supplied by user on 2026-12-18.
+100080,16677,18300,1623,Atreus,,That’s what you get!,นแหละองเาจะไบ!,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,นั่นแหละ สมควรแล้ว!,Thai dialogue explicitly supplied by user on 2026-12-18.
+100081,20422,22637,2215,Atreus,,Think I’m afraid of you?!,ดาากวเาหอไง?!,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,คิดว่าข้ากลัวเจ้างั้นรึ?!,Thai dialogue explicitly supplied by user on 2026-12-18.
+100082,26313,28500,2187,Atreus,,You’re nothing to me!,เาไาอะไราหบาเลย!,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าไม่มีค่าอะไรสำหรับข้าเลย!,Thai dialogue explicitly supplied by user on 2026-12-18.
+100083,28800,29300,500,Atreus,,NOTHING!,ไาเลย!,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ไม่มีค่าเลย!,Thai dialogue explicitly supplied by user on 2026-12-18.
+100084,36857,37942,1085,Atreus,,We DID it.,เราาาเจแว,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,พวกเราทำได้แล้ว,Thai dialogue explicitly supplied by user on 2026-12-18.
+100085,48004,48625,621,Atreus,,What?,อะไรนะ?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,อะไรนะ?,Thai dialogue explicitly supplied by user on 2026-12-18.
+100086,49849,51006,1157,Atreus,,Are you serious?,เาดจงหอ?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,พูดจริงเหรอ?,Thai dialogue explicitly supplied by user on 2026-12-18.
+100087,52632,53657,1025,Atreus,,I found the deer.,าพบกวางแว,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ข้าเจอกวางแล้ว,Thai dialogue explicitly supplied by user on 2026-12-18.
+100088,55485,56711,1226,Atreus,,I proved myself.,าจวเองไแว,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ข้าพิสูจน์ตัวเองได้แล้ว,Thai dialogue explicitly supplied by user on 2026-12-18.
+100089,58473,59568,1095,Atreus,,How am I not ready?,างไพอมตรงไหนหอ?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ทำไมข้าถึงยังไม่พร้อม?,Thai dialogue explicitly supplied by user on 2026-12-18.
+100090,65610,69850,4240,Atreus,,I haven’t been sick in a long time. I can do this.,าไไวยมานานแว าาไ,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ข้าไม่ได้ป่วยมานานแล้ว ข้าทำได้,Thai dialogue explicitly supplied by user on 2026-12-18.
+100091,2290,3250,960,Kratos,vo_lvl_pro_s078_010_kra_stem,"Inside, boy.",เาไปางใน เาห,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เข้าไปข้างใน เจ้าหนู,Thai dialogue explicitly supplied by user on 2026-12-18.
+100092,360,1410,1050,Kratos,vo_lvl_pro_s080_010_kra_stem,You lost control.,เามสไอ,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าควบคุมตัวเองไม่ได้แล้ว,Thai dialogue explicitly supplied by user on 2026-12-18.
+100093,5560,6980,1420,Kratos,,Anger can be a weapon,ความโกรธเนอาธไ,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ความโกรธเป็นอาวุธได้,Thai dialogue explicitly supplied by user on 2026-12-18.
+100094,7900,8840,940,Kratos,,if you control it—,หากเาควบมน—,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,หากเจ้าควบคุมมันได้—,Thai dialogue explicitly supplied by user on 2026-12-18.
+100095,9210,9850,640,Kratos,,use it.,จงใน,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,จงใช้มัน,Thai dialogue explicitly supplied by user on 2026-12-18.
+100096,10410,11610,1200,Kratos,,You clearly cannot.,เางาไไแๆ,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,แต่เจ้าเห็นได้ชัดว่าทำไม่ได้,Thai dialogue explicitly supplied by user on 2026-12-18.
+100097,12525,13050,525,Kratos,,When you lose…,เอเาญเย...,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เมื่อเจ้าเสีย...,Thai dialogue explicitly supplied by user on 2026-12-18.
+100098,18340,18700,360,Kratos,,Fine.,ไ,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ก็ได้,Thai dialogue explicitly supplied by user on 2026-12-18.
+100099,23240,24040,800,Kratos,,Come on then.,เามา,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,งั้นก็เข้ามา,Thai dialogue explicitly supplied by user on 2026-12-18.
+100100,26750,27700,950,Kratos,,I want you to try.,าอยากใเาลอง,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ข้าอยากให้เจ้าลอง,Thai dialogue explicitly supplied by user on 2026-12-18.
+100101,33880,34460,580,Kratos,,Try again.,ลองใหกคง,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ลองใหม่อีกครั้ง,Thai dialogue explicitly supplied by user on 2026-12-18.
+100102,38350,39160,810,Kratos,,Too slow.,าไป,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ช้าเกินไป,Thai dialogue explicitly supplied by user on 2026-12-18.
+100103,39610,40440,830,Kratos,,Try again.,ลองใหกคง,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ลองใหม่อีกครั้ง,Thai dialogue explicitly supplied by user on 2026-12-18.
+100104,42230,43360,1130,Kratos,,Weak. Again.,อนด เอาให,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,อ่อนแอ อีกครั้ง,Thai dialogue explicitly supplied by user on 2026-12-18.
+100105,44780,45050,270,Kratos,,Again.,กคง,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,อีกครั้ง,Thai dialogue explicitly supplied by user on 2026-12-18.
+100106,45840,46160,320,Kratos,,AGAIN.,กคง,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,อีกครั้ง,Thai dialogue explicitly supplied by user on 2026-12-18.
+100107,56970,62510,5540,Kratos,,Your anger… you can get lost in it. The path ahead is difficult,ความโกรธของเา... เาอาจหลงทางไปบนไ เนทางางหานยากาบาก,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ความโกรธของเจ้า... เจ้าอาจหลงทางอยู่ในนั้น เส้นทางข้างหน้ายากลำบาก,Thai dialogue explicitly supplied by user on 2026-12-18.
+100108,64210,67290,3080,Kratos,,"and you, Atreus, are clearly not ready.",และเา อเทรส เางไพอมอางเนได,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,และเจ้า อาเทรอัส เห็นได้ชัดว่ายังไม่พร้อม,Thai dialogue explicitly supplied by user on 2026-12-18.
+100109,70850,71350,500,Kratos,,QUIET.,เยบไ,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เงียบ,Thai dialogue explicitly supplied by user on 2026-12-18.
+100110,93960,96500,2540,Kratos,,Boy. Beneath the floor. Now…,เาห ในน เยว...,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าหนู ใต้พื้น เดี๋ยวนี้...,Thai dialogue explicitly supplied by user on 2026-12-18.
+100111,99390,100060,670,Kratos,,I do not know.,าไ,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ข้าไม่รู้,Thai dialogue explicitly supplied by user on 2026-12-18.
+100112,101600,103190,1590,Kratos,,I do not know. Get IN.,าไ เาไปางในซะ,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ข้าไม่รู้ เข้าไปข้างใน,Thai dialogue explicitly supplied by user on 2026-12-18.
+100113,135655,136593,938,Kratos,,What do you want?,เาองการงใด?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าต้องการอะไร?,Thai dialogue explicitly supplied by user on 2026-12-18.
+100114,142530,144510,1980,Kratos,,"Whatever it is you seek, I do not have it.",ไาเาจะตามหางใด าไงนใเาหรอก,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ไม่ว่าเจ้าจะแสวงหาสิ่งใด ข้าก็ไม่มีให้,Thai dialogue explicitly supplied by user on 2026-12-18.
+100115,146940,148030,1090,Kratos,,You should move on.,เาควรไปอไแว,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าควรไปเสีย,Thai dialogue explicitly supplied by user on 2026-12-18.
+100116,168180,170570,2390,Kratos,,You do not want this fight.,เาไองการการอคงหรอก,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าไม่อยากสู้ศึกนี้หรอก,Thai dialogue explicitly supplied by user on 2026-12-18.
+100117,182560,183660,1100,Kratos,,Leave,ออกไป,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ออกไป,Thai dialogue explicitly supplied by user on 2026-12-18.
+100118,184726,185460,734,Kratos,,my,ของา,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,จากบ้าน,Thai dialogue explicitly supplied by user on 2026-12-18.
+100119,187395,188540,1145,Kratos,,home.,กบาน,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ของข้า,Thai dialogue explicitly supplied by user on 2026-12-18.
+100120,202760,203970,1210,Kratos,,I warned you—,าเอนเาแว—,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ข้าเตือนเจ้าแล้ว—,Thai dialogue explicitly supplied by user on 2026-12-18.
+100121,211050,212330,1280,Kratos,,You would not listen.,เาไยอมง,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าไม่ยอมฟัง,Thai dialogue explicitly supplied by user on 2026-12-18.
+100122,2004,6137,4133,Atreus,vo_lvl_pro_s080_010_son_stem,That thing was trying to kill us. It’s not like you don’t get angry in a fight.,งนพยายามจะาเรา นไางจากเาเวลาโกรธตอนหรอก,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าตัวนั้นจะฆ่าพวกเรา ไม่ใช่ว่าท่านไม่โกรธเวลาสู้ซะหน่อย,Thai dialogue explicitly supplied by user on 2026-12-18.
+100123,12820,16281,3461,Atreus,,I haven’t been sick in a long time. I’m better now.,าไไวยมานานแว ตอนานแว,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ข้าไม่ได้ป่วยมานานแล้ว ตอนนี้ข้าหายดีแล้ว,Thai dialogue explicitly supplied by user on 2026-12-18.
+100124,25798,26977,1179,Atreus,,You want me to hit you?,านอยากใาชกานหอ,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,อยากให้ข้าตีเจ้าเหรอ?,Thai dialogue explicitly supplied by user on 2026-12-18.
+100125,32168,34056,1888,Atreus,,OWWW! What are you—?,โย! านาอะไร—?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,โอ๊ย! ทำอะไรเนี่ย—?,Thai dialogue explicitly supplied by user on 2026-12-18.
+100126,37831,38787,956,Atreus,,Why are you doing that?,านาแบบนาไม,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ทำไมถึงทำแบบนั้น?,Thai dialogue explicitly supplied by user on 2026-12-18.
+100127,41921,42565,644,Atreus,,Cut it out!,หดนะ!,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,หยุดเดี๋ยวนี้นะ!,Thai dialogue explicitly supplied by user on 2026-12-18.
+100128,45225,45840,615,Atreus,,STOP IT!,หดเยว!,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,หยุดเถอะ!,Thai dialogue explicitly supplied by user on 2026-12-18.
+100129,48764,50040,1276,,,(slight cough),(ไอเบาๆ),NON_SPEECH_KEEP_ORIGINAL,,vo_lvl_forest.sbp,,
+100130,70078,70811,733,Atreus,,What was that?,นอะไระ?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,นั่นเสียงอะไร?,Thai dialogue explicitly supplied by user on 2026-12-18.
+100131,88326,90371,2045,Atreus,,What’s going on? Do you know him?,เดอะไรน? านอกเขาหอ?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เกิดอะไรขึ้น? ท่านรู้จักเขาเหรอ?,Thai dialogue explicitly supplied by user on 2026-12-18.
+100132,96433,98034,1601,Atreus,,But… you told me never to go down there.,แ... านอบอกาาามลงไปนเดขาด,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,แต่... ท่านบอกข้าว่าห้ามลงไปข้างล่างนั่น,Thai dialogue explicitly supplied by user on 2026-12-18.
+100133,98699,99300,601,Atreus,,Who is that?,นใครน?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,นั่นใครกัน?,Thai dialogue explicitly supplied by user on 2026-12-18.
+100134,100593,101556,963,Atreus,,What's he talking about?,เขาดเองอะไรของเขา?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เขาพูดเรื่องอะไร?,Thai dialogue explicitly supplied by user on 2026-12-18.
+100135,80070,81600,1530,Baldur,vo_lvl_pro_s080_010_bld_stem,Come on out!,ออกมาเยว!,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ออกมาสิ!,Thai dialogue explicitly supplied by user on 2026-12-18.
+100136,82930,85250,2320,Baldur,,It's no use hiding anymore.,อนวไปไประโยชแว,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ซ่อนตัวต่อไปก็ไร้ประโยชน์แล้ว,Thai dialogue explicitly supplied by user on 2026-12-18.
+100137,86130,87810,1680,Baldur,,I know who you are…,าวงแวาเาเนใคร...,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ข้ารู้ว่าเจ้าเป็นใคร...,Thai dialogue explicitly supplied by user on 2026-12-18.
+100138,90570,93920,3350,Baldur,,"more importantly, I know what you are!",และาญกาน าาเาเนอะไร!,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ที่สำคัญกว่านั้น ข้ารู้ว่าเจ้าเป็นตัวอะไร!,Thai dialogue explicitly supplied by user on 2026-12-18.
+100139,107860,113040,5180,Baldur,,Just tell me what I want to know! No need for this to get bloody.,บอกงาองการมา! ไาเนองใเององนองเอดหรอก,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,แค่บอกสิ่งที่ข้าอยากรู้มา! ไม่จำเป็นต้องนองเลือดหรอก,Thai dialogue explicitly supplied by user on 2026-12-18.
+100140,122500,127340,4840,Baldur,,Huh. I thought you'd be bigger., ากาเาจะวใหกาเยก,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,หึ นึกว่าเจ้าจะตัวใหญ่กว่านี้ซะอีก,Thai dialogue explicitly supplied by user on 2026-12-18.
+100141,128800,131050,2250,Baldur,,But you’re definitely the one.,แเาอคนนแๆ,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,แต่เจ้าคือคนนั้นแน่นอน,Thai dialogue explicitly supplied by user on 2026-12-18.
+100142,132060,134220,2160,Baldur,,"Long way from home, aren't you?",ไกลจากานมาพอสมควรเลยนะ เาาไหม?,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,มาไกลจากบ้านเหมือนกันนะเนี่ย?,Thai dialogue explicitly supplied by user on 2026-12-18.
+100143,137270,141740,4470,Baldur,,"Oh, you already know the answer to that.",โ เาาตอบนอแว,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,โอ้ เจ้าก็รู้อยู่แล้วนี่,Thai dialogue explicitly supplied by user on 2026-12-18.
+100144,148740,154760,6020,Baldur,,Hahaha. And here I thought your kind was supposed to be so enlightened.,าๆๆ ากาพวกเาจะฉลาดปราดเปองเยก,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ฮ่าฮ่าฮ่า แล้วนี่ข้านึกว่าเผ่าพันธุ์ของเจ้าจะบรรลุธรรมกันซะอีก,Thai dialogue explicitly supplied by user on 2026-12-18.
+100145,154760,158760,4000,Baldur,,So much better than us. So much smarter.,กาพวกเราก ฉลาดกาพวกเราก,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เหนือกว่าพวกเราตั้งเยอะ ฉลาดกว่าตั้งเยอะ,Thai dialogue explicitly supplied by user on 2026-12-18.
+100146,159790,165860,6070,Baldur,,And yet you hide out here in the woods—like a coward.,แเากบมาหลบอนวอในาแง—เหอนคนขลาด,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,แต่กลับหลบซ่อนตัวอยู่ในป่าแบบนี้—เหมือนคนขี้ขลาด,Thai dialogue explicitly supplied by user on 2026-12-18.
+100147,170510,177310,6800,Baldur,,Oh… I’m pretty sure I do.,โ... านใจาา,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,โอ้... ข้าว่าข้าก็รู้ดีนะ,Thai dialogue explicitly supplied by user on 2026-12-18.
+100148,189680,195370,5690,Baldur,,You are going to have to kill me for that to happen.,เาคงองาาเยอน เองนงจะเดนไ,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,เจ้าต้องฆ่าข้าให้ได้ก่อน ถึงจะเป็นแบบนั้นได้,Thai dialogue explicitly supplied by user on 2026-12-18.
+100149,205000,206110,1110,Baldur,,Finally.,ในด,SPOKEN_DIALOGUE,,vo_lvl_forest.sbp,ในที่สุด,Thai dialogue explicitly supplied by user on 2026-12-18.

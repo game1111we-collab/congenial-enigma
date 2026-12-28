@@ -1,0 +1,4 @@
+setup /check exit 0
+source files left: ['Bisque.cs', 'Blue.cs', 'Gray.cs', 'SGIGray.cs', 'TixGray.cs', 'TK.cs', 'TkWin.cs', 'WmDefault.cs']
+files containing an API key: [] | github files: 20
+installer MB: 117
